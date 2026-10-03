@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0061-rotate-list) |
 | [0658-find-k-closest-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0658-find-k-closest-elements) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Array
 |  |
 | ------- |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0875-koko-eating-bananas) |
 | [0973-k-closest-points-to-origin](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0973-k-closest-points-to-origin) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
 |  |
 | ------- |
@@ -115,4 +117,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0658-find-k-closest-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0658-find-k-closest-elements) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
