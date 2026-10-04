@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0678-valid-parenthesis-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0678-valid-parenthesis-string) |
 | [0692-top-k-frequent-words](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0692-top-k-frequent-words) |
 ## Trie
 |  |
@@ -138,4 +139,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0054-spiral-matrix) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0678-valid-parenthesis-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0678-valid-parenthesis-string) |
+## Stack
+|  |
+| ------- |
+| [0678-valid-parenthesis-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0678-valid-parenthesis-string) |
+## Greedy
+|  |
+| ------- |
+| [0678-valid-parenthesis-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0678-valid-parenthesis-string) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0678-valid-parenthesis-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0678-valid-parenthesis-string) |
 <!---LeetCode Topics End-->
