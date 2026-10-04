@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0054-spiral-matrix](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0054-spiral-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0268-missing-number) |
@@ -125,9 +126,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0268-missing-number) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
