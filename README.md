@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0054-spiral-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0215-kth-largest-element-in-an-array) |
+| [0229-majority-element-ii](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0347-top-k-frequent-elements) |
 | [0658-find-k-closest-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0658-find-k-closest-elements) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0215-kth-largest-element-in-an-array) |
+| [0229-majority-element-ii](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0347-top-k-frequent-elements) |
 | [0658-find-k-closest-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0658-find-k-closest-elements) |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0001-two-sum) |
+| [0229-majority-element-ii](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0692-top-k-frequent-words) |
@@ -98,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0692-top-k-frequent-words) |
 ## String
@@ -155,4 +159,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0678-valid-parenthesis-string) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
