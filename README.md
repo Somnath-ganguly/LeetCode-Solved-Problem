@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0692-top-k-frequent-words) |
+| [4006-count-valid-prefixes](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/4006-count-valid-prefixes) |
 ## String
 |  |
 | ------- |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0678-valid-parenthesis-string) |
 | [0692-top-k-frequent-words](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0692-top-k-frequent-words) |
 | [3794-reverse-string-prefix](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/3794-reverse-string-prefix) |
+| [4006-count-valid-prefixes](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/4006-count-valid-prefixes) |
 ## Trie
 |  |
 | ------- |
