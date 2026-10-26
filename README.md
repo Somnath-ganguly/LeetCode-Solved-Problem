@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0061-rotate-list) |
 | [0567-permutation-in-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0567-permutation-in-string) |
 | [0658-find-k-closest-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0658-find-k-closest-elements) |
+| [2000-reverse-prefix-of-word](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2000-reverse-prefix-of-word) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3794-reverse-string-prefix](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/3794-reverse-string-prefix) |
 ## Array
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0678-valid-parenthesis-string) |
 | [0692-top-k-frequent-words](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0692-top-k-frequent-words) |
+| [2000-reverse-prefix-of-word](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2000-reverse-prefix-of-word) |
 | [3794-reverse-string-prefix](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/3794-reverse-string-prefix) |
 | [4006-count-valid-prefixes](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/4006-count-valid-prefixes) |
 ## Trie
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0678-valid-parenthesis-string) |
+| [2000-reverse-prefix-of-word](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2000-reverse-prefix-of-word) |
 ## Greedy
 |  |
 | ------- |
