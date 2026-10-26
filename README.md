@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0567-permutation-in-string) |
 | [0658-find-k-closest-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0658-find-k-closest-elements) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3794-reverse-string-prefix](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/3794-reverse-string-prefix) |
 ## Array
 |  |
 | ------- |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0678-valid-parenthesis-string) |
 | [0692-top-k-frequent-words](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0692-top-k-frequent-words) |
+| [3794-reverse-string-prefix](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/3794-reverse-string-prefix) |
 ## Trie
 |  |
 | ------- |
