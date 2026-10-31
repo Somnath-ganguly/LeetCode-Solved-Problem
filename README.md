@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0875-koko-eating-bananas) |
 | [0973-k-closest-points-to-origin](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0973-k-closest-points-to-origin) |
+| [1331-rank-transform-of-an-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/1331-rank-transform-of-an-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
 |  |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0767-reorganize-string) |
 | [0973-k-closest-points-to-origin](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0973-k-closest-points-to-origin) |
+| [1331-rank-transform-of-an-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/1331-rank-transform-of-an-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0767-reorganize-string) |
+| [1331-rank-transform-of-an-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/1331-rank-transform-of-an-array) |
 ## Bucket Sort
 |  |
 | ------- |
