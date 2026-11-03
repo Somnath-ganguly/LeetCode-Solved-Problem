@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0347-top-k-frequent-elements) |
+| [0502-ipo](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0502-ipo) |
 | [0658-find-k-closest-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0692-top-k-frequent-words) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0347-top-k-frequent-elements) |
+| [0502-ipo](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0502-ipo) |
 | [0658-find-k-closest-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0767-reorganize-string) |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0347-top-k-frequent-elements) |
+| [0502-ipo](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0502-ipo) |
 | [0658-find-k-closest-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0767-reorganize-string) |
@@ -179,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0502-ipo](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0502-ipo) |
 | [0678-valid-parenthesis-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0678-valid-parenthesis-string) |
 | [0767-reorganize-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0767-reorganize-string) |
 ## Bracket Sequences
