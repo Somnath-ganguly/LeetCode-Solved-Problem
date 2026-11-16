@@ -13,11 +13,9 @@ public:
                 continue;
             }
         }
-        if(a[0]==0){
-           a.insert(a.begin(),1); 
-        }else {
-        a.insert(a.begin(),0);
-        }
+        
+        a.insert(a.begin(),1);
+        
         return a;
     }
 };
