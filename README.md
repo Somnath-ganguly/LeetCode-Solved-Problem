@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0001-two-sum) |
+| [0205-isomorphic-strings](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0347-top-k-frequent-elements) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0205-isomorphic-strings) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0678-valid-parenthesis-string) |
