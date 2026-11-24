@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0061-rotate-list) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0345-reverse-vowels-of-a-string) |
 | [0567-permutation-in-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0567-permutation-in-string) |
 | [0658-find-k-closest-elements](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0658-find-k-closest-elements) |
 | [2000-reverse-prefix-of-word](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2000-reverse-prefix-of-word) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0205-isomorphic-strings) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0345-reverse-vowels-of-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0678-valid-parenthesis-string) |
