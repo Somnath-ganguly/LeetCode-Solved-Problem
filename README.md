@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0022-generate-parentheses) |
 | [0205-isomorphic-strings](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0205-isomorphic-strings) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0345-reverse-vowels-of-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0022-generate-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0678-valid-parenthesis-string) |
 ## Stack
 |  |
@@ -194,9 +196,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0022-generate-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0678-valid-parenthesis-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0229-majority-element-ii) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
