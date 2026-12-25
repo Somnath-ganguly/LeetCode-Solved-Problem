@@ -1,27 +1,29 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-        vector<int> res;       
-
-        int n=nums.size();
-        vector<pair<long long, int>> valueIndex;
-        for(int idx=0; idx<n; idx++){
-            valueIndex.push_back({nums[idx], idx});
+        vector<pair<long long, int>> seen;
+        int n = nums.size();
+        
+        for(int i=0; i<n; i++){
+            seen.push_back({nums[i], i});
         }
-        sort(valueIndex.begin(), valueIndex.end());
 
-        int left=0, right=n-1;
-        while(left<right){
-            if((valueIndex[left].first+valueIndex[right].first) > target){
-                right--;
+        sort(seen.begin(), seen.end());
+        int i=0, j=n-1;
+        int a,b;
+
+        while(i<j){
+            if(seen[i].first+seen[j].first > target){
+                j--;
                 continue;
             }
-            if((valueIndex[left].first+valueIndex[right].first) < target){
-                left++;
+            if(seen[i].first+seen[j].first < target){
+                i++;
                 continue;
             }
-            return {valueIndex[left].second, valueIndex[right].second};
+            return {seen[i].second, seen[j].second};
+
         }
-        return {-1,-1};
+        return {};
     }
 };
