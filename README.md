@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0145-binary-tree-postorder-traversal) |
 | [0678-valid-parenthesis-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0678-valid-parenthesis-string) |
 | [2000-reverse-prefix-of-word](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2000-reverse-prefix-of-word) |
 ## Greedy
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0102-binary-tree-level-order-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0145-binary-tree-postorder-traversal) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -224,4 +226,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0102-binary-tree-level-order-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0145-binary-tree-postorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0145-binary-tree-postorder-traversal](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0145-binary-tree-postorder-traversal) |
 <!---LeetCode Topics End-->
