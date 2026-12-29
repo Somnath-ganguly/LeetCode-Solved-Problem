@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0973-k-closest-points-to-origin) |
 | [1331-rank-transform-of-an-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/1331-rank-transform-of-an-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2418-sort-the-people](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2418-sort-the-people) |
 ## Binary Search
 |  |
 | ------- |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0767-reorganize-string) |
 | [0973-k-closest-points-to-origin](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0973-k-closest-points-to-origin) |
 | [1331-rank-transform-of-an-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/1331-rank-transform-of-an-array) |
+| [2418-sort-the-people](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2418-sort-the-people) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0767-reorganize-string) |
 | [1331-rank-transform-of-an-array](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/1331-rank-transform-of-an-array) |
+| [2418-sort-the-people](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2418-sort-the-people) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -141,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/0767-reorganize-string) |
 | [2000-reverse-prefix-of-word](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2000-reverse-prefix-of-word) |
+| [2418-sort-the-people](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/2418-sort-the-people) |
 | [3794-reverse-string-prefix](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/3794-reverse-string-prefix) |
 | [4006-count-valid-prefixes](https://github.com/Somnath-ganguly/LeetCode-Solved-Problem/tree/master/4006-count-valid-prefixes) |
 ## Trie
